@@ -190,7 +190,9 @@ def consultar_modelo(mensajes, max_tokens=MAX_TOKENS_ACUSE, temperature=0.2):
 _CRITERIOS = {
     "open": ("Respuesta libre (horas, cantidad de tareas, etc.). Puntuá según la gravedad de "
              "lo que describe: 1 = problema muy grave / mucho tiempo perdido; 5 = prácticamente "
-             "no hay problema."),
+             "no hay problema. Si responde con un rango de horas por semana: menos de 1 h = 4 o 5; "
+             "de 1 a 3 h = 3; más de 3 h = 1 o 2. Si compara con el pasado: más que hace un año = 1 o 2; "
+             "igual = 3; menos = 4 o 5."),
     "sinoparcial": ("Respuesta tipo Sí / Parcial / No sobre una buena práctica. "
                     "No = 1 o 2, Parcial = 3, Sí = 4 o 5 (ajustá según los matices)."),
     "frecuencia": ("Frecuencia de un PROBLEMA. Siempre / Frecuentemente = 1 o 2; A veces = 3; "

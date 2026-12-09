@@ -21,7 +21,7 @@
       "preguntas": [
         {
           "id": "t1",
-          "texto": "¿Cuántas horas por semana dedicás a responder emails?",
+          "texto": "¿Cuántas horas por semana dedicás a responder emails? Con un rango alcanza: menos de 1 h, de 1 a 3 h o más de 3 h.",
           "tipo": "open"
         },
         {
@@ -41,7 +41,7 @@
         },
         {
           "id": "t5",
-          "texto": "¿Cuánto tiempo perdés buscando información dispersa (emails, docs, chats)?",
+          "texto": "¿Cuánto tiempo perdés por semana buscando información dispersa (emails, docs, chats)? Con un rango alcanza: menos de 1 h, de 1 a 3 h o más de 3 h.",
           "tipo": "open"
         }
       ]
@@ -85,7 +85,7 @@
       "preguntas": [
         {
           "id": "c1",
-          "texto": "¿Cuánto tiempo dedicás por semana a redactar comunicados, emails o informes?",
+          "texto": "¿Cuánto tiempo dedicás por semana a redactar comunicados, emails o informes? Con un rango alcanza: menos de 1 h, de 1 a 3 h o más de 3 h.",
           "tipo": "open"
         },
         {
@@ -117,7 +117,7 @@
       "preguntas": [
         {
           "id": "d1",
-          "texto": "¿Cuánto tiempo dedicás a leer y resumir documentos extensos?",
+          "texto": "¿Cuánto tiempo dedicás por semana a leer y resumir documentos extensos? Con un rango alcanza: menos de 1 h, de 1 a 3 h o más de 3 h.",
           "tipo": "open"
         },
         {
